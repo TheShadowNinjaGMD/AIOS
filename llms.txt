@@ -1,0 +1,10 @@
+# AIOS
+
+> AIOS is a concept preview for one intelligent operating layer across every AI model, tool and workflow. This site is a simulated preview, not a released product.
+
+- Tagline: One place for every AI. Work smarter, not harder.
+- Core idea: give AIOS the goal; AIOS plans, routes, builds, tests and verifies.
+- Ideas shown: Universal Context, intelligent model routing, intent-scoped editing, autonomous execution, local privacy workflows, UltraBuild and Infinity modes, AIOS Connect.
+- Pricing shown is proposed and not final.
+
+Page: https://theshadowninjagmd.github.io/AIOS/
